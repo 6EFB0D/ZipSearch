@@ -1,7 +1,7 @@
 # ArkLidFind - アーカイブログ横断検索ツール
 
-**バージョン**: 1.0.12（商用・prerelease）  
-**製品ページ**: https://office-goplan.com/zipsearch  
+**バージョン**: 1.0.13（商用・prerelease）  
+**製品ページ**: https://office-goplan.com/arklidfind  
 **サポート**: support@office-goplan.com ／ [お問い合わせフォーム](https://docs.google.com/forms/d/1NpXzk1kyUn2LhUzQhhMHq_tnT1oOGAsv561L-7nMfos/viewform)
 
 ZIP・ローカル・HTTP(S) 上のログや CSV を、**展開せずに横断検索**できる Windows 向けツールです。主製品は **GUI** です。
@@ -70,7 +70,7 @@ ZIP・ローカル・HTTP(S) 上のログや CSV を、**展開せずに横断�
 ## インストール
 
 1. [リリースページ](https://github.com/6EFB0D/ZipSearch/releases)下部の **Assets** から  
-   `ArkLidFind-1.0.12-prod-setup.exe`（または案内の **setup.zip**）をダウンロード  
+   `ArkLidFind-1.0.13-prod-setup.exe`（または案内の **setup.zip**）をダウンロード  
    ※ Source code の zip/tar はインストーラではありません
 2. **ArkLidFind を終了してから** セットアップを実行する
 3. **利用規約に同意**したうえでインストールする
@@ -103,7 +103,7 @@ Python の別途インストールは不要です。
 
 ## サポート
 
-* 製品ページ: https://office-goplan.com/zipsearch  
+* 製品ページ: https://office-goplan.com/arklidfind  
 * メール: support@office-goplan.com
 * [お問い合わせフォーム](https://docs.google.com/forms/d/1NpXzk1kyUn2LhUzQhhMHq_tnT1oOGAsv561L-7nMfos/viewform)
 
