@@ -1,6 +1,6 @@
 # ArkLidFind - アーカイブログ横断検索ツール
 
-**バージョン**: 1.0.13（商用・prerelease）  
+**バージョン**: 1.0.13（商用）  
 **製品ページ**: https://office-goplan.com/arklidfind  
 **サポート**: support@office-goplan.com ／ [お問い合わせフォーム](https://docs.google.com/forms/d/1NpXzk1kyUn2LhUzQhhMHq_tnT1oOGAsv561L-7nMfos/viewform)
 
